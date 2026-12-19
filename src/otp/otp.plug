@@ -7,3 +7,6 @@ Description = This adds OTP feature to errbot.
 
 [Python]
 Version = 3
+
+[Errbot]
+min = 6.1.0
